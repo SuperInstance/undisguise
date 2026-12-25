@@ -57,11 +57,11 @@ No dependencies. Only addition, multiplication, division and square roots, so th
 
 ## How it is checked
 
-Five shapes of network with random weights, 200 costumes each: rescaled up to a thousandfold, shuffled, with neurons added that are unheard, constant, silent or split. All 1,000 were recognised. With one weight changed by about one percent, none passed for the same. 200 networks that went through 32-bit numbers were all recognised.
+Five shapes of network with random weights, 200 costumes each: made up to 90 times louder or quieter, shuffled, with neurons added that are unheard, constant, silent or split. All 1,000 were recognised. With one weight changed by about one percent, none passed for the same. 200 networks that went through 32-bit numbers were all recognised.
 
 The weights in the tests are random, not trained.
 
-A name for a network of 26,000 weights takes a few milliseconds: `cargo run --release --example costume`.
+A name for a network of 26,000 weights takes about ten milliseconds: `cargo run --release --example costume`.
 
 ## Is this new?
 
