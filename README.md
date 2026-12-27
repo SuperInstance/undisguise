@@ -1,6 +1,6 @@
 # undisguise
 
-[![CI](https://github.com/SuperInstance/undisguise/actions/workflows/ci.yml/badge.svg)](https://github.com/SuperInstance/undisguise/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![CI](https://github.com/SuperInstance/undisguise/actions/workflows/ci.yml/badge.svg)](https://github.com/SuperInstance/undisguise/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](https://github.com/SuperInstance/undisguise/blob/main/LICENSE)
 
 **Are these two neural networks the same one in disguise?**
 
@@ -66,6 +66,17 @@ A name for a network of 26,000 weights takes about ten milliseconds: `cargo run 
 ## Is this new?
 
 The theory is not. That scale can be moved between layers is used in *equi-normalization* (Stock and others, 2019) and *cross-layer equalization* (Nagel and others, 2021), and canonical forms have been studied. The paper above has the references. We know of no other small tool that answers the plain question.
+
+## References
+
+- Stock, P., Joulin, A., Gribonval, R., Graham, B. & Jégou, H. (2019). And
+  the bit goes down: revisiting the quantization of neural networks. *ICLR*.
+  (Equi-normalization: moving scale between layers.)
+- Nagel, M. et al. (2021). Data-free quantization through weight
+  equalization and bias correction. *IEEE Trans. Pattern Analysis and
+  Machine Intelligence* 43(9). (Cross-layer equalization.)
+- Design record and full references:
+  [plato-papers series/3](https://github.com/SuperInstance/plato-papers/blob/main/series/3-the-shape-of-a-network.md).
 
 ## License
 

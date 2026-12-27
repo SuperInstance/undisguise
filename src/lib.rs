@@ -29,7 +29,7 @@
 //! which one you use.
 #![forbid(unsafe_code)]
 #![warn(missing_docs)]
-
+#![doc = include_str!("../README.md")]
 mod canon;
 mod hash;
 mod network;
