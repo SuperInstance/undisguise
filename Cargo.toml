@@ -1,11 +1,13 @@
 [package]
 name = "undisguise"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.75"
 license = "MIT"
 description = "Are these two neural networks the same one in disguise? Finds the common form behind rescaled, shuffled, padded and split neurons"
 repository = "https://github.com/SuperInstance/undisguise"
+documentation = "https://docs.rs/undisguise"
+readme = "README.md"
 keywords = ["neural-network", "fingerprint", "relu", "canonical", "model"]
 categories = ["algorithms", "science"]
 exclude = [".github"]

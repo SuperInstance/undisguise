@@ -27,7 +27,7 @@ assert_eq!(same(&net, &costume, 1e-9), Answer::Same);
 
 ```toml
 [dependencies]
-undisguise = { git = "https://github.com/SuperInstance/undisguise" }
+undisguise = "0.1"
 ```
 
 ## What it gives you
@@ -70,3 +70,7 @@ The theory is not. That scale can be moved between layers is used in *equi-norma
 ## License
 
 MIT
+
+## Related
+
+- [entropy-codec](https://github.com/SuperInstance/entropy-codec) — canonical forms and measured redundancy for byte streams
